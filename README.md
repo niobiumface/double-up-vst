@@ -2,6 +2,8 @@
 
 Zero-latency vocal doubler and quad stack processor for Rap & R&B in an 18-colour underground graffiti booth UI: dynamic transient tightening, 1/2/4 voices, octave layer, built-in double de-esser and RAP/RNB voicing.
 
+<img src="docs/screenshot.png" alt="Double Up plugin window" width="780">
+
 Free VST3 effect for Windows by [n-f.pro](https://n-f.pro/tools/double-up/). Requirements: Windows 10/11 x64 (MSVC static runtime – no VC++ Redistributable required); 64-bit DAW with VST3 support (Mono→Stereo, Stereo→Stereo, Mono→Mono) or Standalone x64 executable; Compiled with C++20 & JUCE 8.0.15 · verified with DoubleUpTests, DoubleUpBench & pluginval strictness 10.
 
 ## Download
